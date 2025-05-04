@@ -5,9 +5,13 @@ We use :
 * a RPi2 to control the main unit
 * a arduino in each cross unit.
 
+![schematics2](https://github.com/user-attachments/assets/38e2b55c-355b-44cf-ba07-68a7da967a42)
+
 # Main unit
 
 ## Hardware
+
+
 
 ## Software
 
