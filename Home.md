@@ -20,9 +20,29 @@ there are several software :
 * A web service for configure the system
 * A Realtime process for managing the light show
 
-###
-login/password :  compost/collaps
-`conda env export > environment.yml`
+### first step
+install raspbian on sdcard and configure :
+`login/password :  compost/collaps`
+
+### configure network 
+with `nmtui` :
+* RPI IP : 192.168.2.2
+* gateway PC IP : 192.168.2.1
+* DNS (Google) : 8.8.8.8
+
+`sudo systemctl restart NetworkManager`
+enable ssh and i2c
+```
+sudo raspi-config
+> interface > ssh > enable
+> interface > i2c > enable
+```
+
+### configure main software
+
+```sudo apt-get install git
+git clone https://github.com/lidiriel/pharma-main-unit.git
+conda env export > environment.yml```
 
 ### webservice
 starting cherrypy web application :
