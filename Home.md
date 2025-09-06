@@ -31,7 +31,8 @@ with `nmtui` :
 * DNS (Google) : 8.8.8.8
 
 `sudo systemctl restart NetworkManager`
-enable ssh and i2c
+
+### enable ssh and i2c
 ```
 sudo raspi-config
 > interface > ssh > enable
@@ -40,9 +41,16 @@ sudo raspi-config
 
 ### configure main software
 
-```sudo apt-get install git
+```
+sudo apt-get update
+sudo apt-get install git
 git clone https://github.com/lidiriel/pharma-main-unit.git
-conda env export > environment.yml```
+conda env export > environment.yml
+```
+
+sudo apt install python3-pip
+
+
 
 ### webservice
 starting cherrypy web application :
