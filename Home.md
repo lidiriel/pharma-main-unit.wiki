@@ -48,18 +48,18 @@ sudo raspi-config
 
 ```
 sudo apt-get update
-sudo apt-get install git vim
+sudo apt-get install git vim python3-pip
 git clone https://github.com/lidiriel/pharma-main-unit.git
 ```
-If you add a new lib for using in source code on your computer make :
-```
-pip freeze > requirements.txt
-```
+If you add a new lib for using in source code on your computer make update **requirements.txt**
 
-sudo apt install python3-pip
-create a virtual environment using python3 -m venv pharma-venv
+
+create a virtual environment using `python3 -m venv pharma-venv`
 for activate the virtual environment : 
-source pharma-venv/bin/activate 
+`source pharma-venv/bin/activate`
+
+install python packages
+`pip install -r requirements.txt`
 
 
 ### webservice
