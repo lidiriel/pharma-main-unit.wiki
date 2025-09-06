@@ -11,9 +11,14 @@ We use :
 
 ## Hardware
 
+We use an old RPI232 bits.
 
 
 ## Software
+
+Limitations :
+
+we can't use conda for virtual environment (because miniforge is not supported on 32bits)
 
 there are several software :
 * A shutdown script
@@ -43,13 +48,18 @@ sudo raspi-config
 
 ```
 sudo apt-get update
-sudo apt-get install git
+sudo apt-get install git vim
 git clone https://github.com/lidiriel/pharma-main-unit.git
-conda env export > environment.yml
+```
+If you add a new lib for using in source code on your computer make :
+```
+pip freeze > requirements.txt
 ```
 
 sudo apt install python3-pip
-
+create a virtual environment using python3 -m venv pharma-venv
+for activate the virtual environment : 
+source pharma-venv/bin/activate 
 
 
 ### webservice
