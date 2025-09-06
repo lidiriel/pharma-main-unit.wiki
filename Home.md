@@ -15,15 +15,15 @@ We use :
 
 ## Software
 
-there are several software : 
-A shutdown script
-A web service for configure the system
-A Realtime process for managing the light show
+there are several software :
+* A shutdown script
+* A web service for configure the system
+* A Realtime process for managing the light show
 
 ###
 login/password :  compost/collaps
-conda env export > environment.yml
+`conda env export > environment.yml`
 
 ### webservice
 starting cherrypy web application :
-python webctrl.py
+`python webctrl.py`
