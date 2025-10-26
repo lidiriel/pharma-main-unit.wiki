@@ -64,7 +64,26 @@ for activate the virtual environment :
 install python packages
 `pip install -r requirements.txt`
 
+## Services
 
-### webservice
-starting cherrypy web application :
+install webservice :
+`sudo cp webconfig.service /lib/systemd/system/`
+`sudo systemctl enable webconfig.service`
+`sudo systemctl start webconfig.service `
+
+install masterservice :
+`sudo cp pharma.service /lib/systemd/system/`
+`sudo systemctl enable pharma.service`
+`sudo systemctl start pharma.service `
+
+install shutdown service :
+`sudo cp shutdown-button.service /lib/systemd/system/`
+`sudo systemctl enable shutdown-button.service`
+`sudo systemctl start shutdown-button.service`
+
+sudo systemctl daemon-reexec
+sudo systemctl daemon-reload
+
+# Developping
+you can start cherrypy web application by :
 `python webctrl.py`
