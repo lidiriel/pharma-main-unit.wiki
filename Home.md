@@ -11,7 +11,10 @@ We use :
 
 ## Hardware
 
-We use an old RPI232 bits.
+We use an old RPI2 32 bits.
+
+on the scene hardware can be poweroff quickly, so we had a UPS HAT (https://wiki.dfrobot.com/Raspberry_Pi_UPS_HAT_SKU_DFR0494)
+
 
 
 ## Software
