@@ -46,6 +46,7 @@ sudo raspi-config
 > interface > ssh > enable
 > interface > i2c > enable
 ```
+install i2c-tools package
 
 ### configure main software
 
@@ -54,15 +55,14 @@ sudo apt-get update
 sudo apt-get install git vim python3-pip
 git clone https://github.com/lidiriel/pharma-main-unit.git
 ```
-If you add a new lib for using in source code on your computer make update **requirements.txt**
+install python packages :
+* python3-smbus
+* python3-serial
+* python3-pyaudio
+* python3-numpy
+* python3-cherrypy3
+* rpi.gpio-common
 
-
-create a virtual environment using `python3 -m venv pharma-venv`
-for activate the virtual environment : 
-`source pharma-venv/bin/activate`
-
-install python packages
-`pip install -r requirements.txt`
 
 ## Services
 
