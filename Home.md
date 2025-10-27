@@ -86,9 +86,7 @@ dtoverlay=i2s-generic
 
 ## Alsa sound configuration
 
-In the config directory we have a asoundrc configuration file. This file is useful to adjust the sound level by software.
-The python process launch by pharma service use the "adc_sv" alsa device.
-Saving the file into **/home/compost/.asoundrc**. After you can type alsamixer, press F6 to select your I2S mic then F4 to set the recording volume and arrow up and down to adjust the volume
+See the dedicated page.
 
 
 ## Services
