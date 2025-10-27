@@ -88,6 +88,10 @@ dtoverlay=i2s-generic
 
 See the dedicated page.
 
+## Python process configuration
+
+See the file **.../src/Config.py** to set the correct configuration.
+
 
 ## Services
 
