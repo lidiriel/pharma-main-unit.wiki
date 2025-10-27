@@ -15,6 +15,10 @@ We use an old RPI2 32 bits.
 
 on the scene hardware can be poweroff quickly, so we had a UPS HAT (https://wiki.dfrobot.com/Raspberry_Pi_UPS_HAT_SKU_DFR0494)
 
+### Input sound signal
+
+for digitalize input sound signal we use an ADC board WM8782
+
 
 
 ## Software
@@ -62,6 +66,24 @@ install python packages :
 * python3-numpy
 * python3-cherrypy3
 * rpi.gpio-common
+
+## Add overlay
+
+get the overlay in the repository **.../config/i2s-generic-overlay.dts**
+
+Generate dtbo and install it in **/boot/overlays/**
+```
+dtc -I dts -O dtb -o i2s-generic.dtbo i2s-generic-overlay.dts`
+sudo cp i2s-generic.dtbo /boot/overlays/.
+```
+
+Activate I2S interface in the file **/boot/firmware/config.txt**
+```
+dtparam=i2s=on
+dtparam=audio=on
+dtoverlay=i2s-generic
+```
+
 
 
 ## Services
