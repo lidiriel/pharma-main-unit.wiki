@@ -19,6 +19,15 @@ on the scene hardware can be poweroff quickly, so we had a UPS HAT (https://wiki
 
 for digitalize input sound signal we use an ADC board WM8782
 
+### Shutdown automation with super caps
+
+We use the solution proposed by [Anmelden](https://www.hackerspace-ffm.de/wiki/index.php?title=Spezial:Anmelden&returnto=Raspi+EDLC+UPS)
+
+<img width="765" height="278" alt="image" src="https://github.com/user-attachments/assets/465a5b86-7c0d-4a13-900f-bbc004b8a089" />
+
+A better solution can be based on TL431 and several transistor. Only for example not tested.
+
+<img width="1351" height="737" alt="image" src="https://github.com/user-attachments/assets/e5992710-f494-44d5-aa62-a087fabba699" />
 
 
 ## Software
