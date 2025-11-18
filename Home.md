@@ -104,18 +104,18 @@ See the file **.../src/Config.py** to set the correct configuration.
 
 ## Services
 
-install webservice :
-```
-sudo cp webconfig.service /lib/systemd/system/
-sudo systemctl enable webconfig.service
-sudo systemctl start webconfig.service
-```
-
 install masterservice :
 ```
-sudo cp pharma.service /lib/systemd/system/
+sudo cp config/pharma.service /lib/systemd/system/
 sudo systemctl enable pharma.service
 sudo systemctl start pharma.service
+```
+
+install webservice :
+```
+sudo cp config/pharma-web.service /lib/systemd/system/
+sudo systemctl enable pharma-web.service
+sudo systemctl start pharma-web.service
 ```
 
 install shutdown service :
