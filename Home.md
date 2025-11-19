@@ -124,6 +124,15 @@ sudo cp shutdown-button.service /lib/systemd/system/
 sudo systemctl enable shutdown-button.service
 sudo systemctl start shutdown-button.service
 ```
+# If problem in startup
+
+remove serial communication cmd line at boot to not interfer with RS485 adapter :
+`console=serial0,115200` in file **/boot/firmware/cmdline.txt**
+and 
+`systemctl stop serial-getty@ttyAMA0.service`
+`systemctl disable serial-getty@ttyAMA0.service`
+
+
 
 
 # Developping
