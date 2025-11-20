@@ -127,11 +127,18 @@ sudo systemctl start shutdown-button.service
 # If problem in startup
 
 remove serial communication cmd line at boot to not interfer with RS485 adapter :
-`console=serial0,115200` in file **/boot/firmware/cmdline.txt**
+
+remove `console=serial0,115200` in file **/boot/firmware/cmdline.txt**
+
 and 
 `systemctl stop serial-getty@ttyAMA0.service`
 `systemctl disable serial-getty@ttyAMA0.service`
 
+# for restarting service
+**sudo visudo**
+
+`compost ALL=NOPASSWD: /bin/systemctl restart pharma-web.service`
+`compost ALL=NOPASSWD: /bin/systemctl restart pharma-web.service`
 
 
 
