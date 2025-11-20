@@ -132,15 +132,18 @@ remove `console=serial0,115200` in file **/boot/firmware/cmdline.txt**
 
 and 
 
-`systemctl stop serial-getty@ttyAMA0.service`
-`systemctl disable serial-getty@ttyAMA0.service`
+```
+systemctl stop serial-getty@ttyAMA0.service
+systemctl disable serial-getty@ttyAMA0.service
+```
 
 # for restarting service
 **sudo visudo**
 
-`compost ALL=NOPASSWD: /bin/systemctl restart pharma.service`
-`compost ALL=NOPASSWD: /bin/systemctl restart pharma-web.service`
-
+```
+compost ALL=NOPASSWD: /bin/systemctl restart pharma.service
+compost ALL=NOPASSWD: /bin/systemctl restart pharma-web.service
+```
 
 
 # Developping
