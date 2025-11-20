@@ -41,6 +41,20 @@ there are several software :
 * A web service for configure the system
 * A Realtime process for managing the light show
 
+The communication between webservice (cherrypy server) and the master process (InterfaceProcessor class) use linux socket. You can grep on ipc in the code (Inter Process Communication).
+The web server can be access by another app via url.
+
+**config/**
+pharma.service, pharma-web.service : two systemd config file for started the service at the pi startup.
+shutdown.service : for clean stop of the Rpi.
+A python config file is available.  Config.py
+
+**src/**
+all python files
+- webctrl.py : webserver python file
+
+
+
 ### first step
 install raspbian on sdcard and configure :
 `login/password :  compost/collaps`
